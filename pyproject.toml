@@ -1,0 +1,32 @@
+[project]
+name = "market-sentiment"
+version = "0.1.0"
+description = "FinBERT-powered sentiment analysis pipeline for NASDAQ tickers using Alpaca and RSS news feeds"
+readme = "README.md"
+authors = [
+    { name = "siwa-p", email = "prasiwakoti@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "feedparser>=6.0.12",
+    "httpx>=0.28.1",
+    "loguru>=0.7",
+    "matplotlib>=3.10.9",
+    "pandas>=3.0.3",
+    "python-dotenv>=1.2.2",
+    "torch>=2.12.0",
+    "transformers>=5.10.1",
+    "yfinance>=1.4.1",
+]
+
+[project.scripts]
+sentiment-analysis = "sentiment_analysis:main"
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.17",
+]

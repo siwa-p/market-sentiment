@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+*.sh
+
+*.env
+!.env.example
+
+# Local data files
+sentiment.db
+tickers_nasdaq.csv
+
+# Generated plots
+scripts/*.png
